@@ -1,0 +1,228 @@
+{
+  "$schema": "./schema.json",
+  "meta": {
+    "name": "Open Nomad Visa Database",
+    "version": "0.1.0",
+    "lastUpdated": "2026-07-27",
+    "maintainer": "Meridian Visa Advisory",
+    "homepage": "https://meridian.genesysconsultancy.co.uk",
+    "license": "CC-BY-4.0",
+    "disclaimer": "General information only, not legal or immigration advice. Income thresholds, fees, and processing times change frequently and vary by consulate and nationality. ALWAYS verify against the official government source before relying on any figure. Final eligibility is determined by the relevant government authority.",
+    "currencyNote": "Thresholds are given in the currency the source government publishes them in (EUR or USD). They are not converted between currencies.",
+    "contribations": "Corrections and additions welcome via pull request — see README. Please cite an official source for any figure you change."
+  },
+  "countries": [
+    {
+      "id": "portugal",
+      "country": "Portugal",
+      "region": "Europe",
+      "schengen": true,
+      "visa": "D8 Digital Nomad Visa",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 3280, "currency": "EUR" },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0.5 },
+      "processingWeeks": { "min": 60, "max": 90 },
+      "pathToResidency": true,
+      "taxNote": "NHR-successor regime offers reduced rates on qualifying foreign income for a limited window — confirm current terms with a tax advisor.",
+      "summary": "The most established nomad visa in Europe, with a clear path to permanent residency and eventual citizenship.",
+      "requirements": [
+        "Proof of remote income at or above the monthly minimum",
+        "Clean criminal record certificate (apostilled)",
+        "Proof of accommodation in Portugal",
+        "Private health insurance valid in Portugal",
+        "NIF (Portuguese tax number)"
+      ]
+    },
+    {
+      "id": "spain",
+      "country": "Spain",
+      "region": "Europe",
+      "schengen": true,
+      "visa": "Digital Nomad Visa (Ley de Startups)",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 2849, "currency": "EUR" },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0.75 },
+      "processingWeeks": { "min": 20, "max": 40 },
+      "pathToResidency": true,
+      "taxNote": "Special expat tax regime may offer a reduced flat rate for a limited number of years for qualifying applicants — confirm eligibility before relying on this.",
+      "summary": "Moves faster than most EU alternatives and explicitly allows up to 20% of income from local clients.",
+      "requirements": [
+        "Proof of remote income at or above the monthly minimum",
+        "Company registration of 1+ years if self-employed",
+        "Clean criminal record certificate (apostilled)",
+        "Private health insurance valid in Spain",
+        "University degree or 3+ years relevant work experience"
+      ]
+    },
+    {
+      "id": "estonia",
+      "country": "Estonia",
+      "region": "Europe",
+      "schengen": true,
+      "visa": "Digital Nomad Visa",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 4500, "currency": "EUR" },
+      "dependents": { "allowed": false, "incomeUpliftPerDependent": null },
+      "processingWeeks": { "min": 4, "max": 8 },
+      "pathToResidency": false,
+      "taxNote": "Estonia's e-Residency is a separate program from this visa — don't confuse the two when researching tax treatment.",
+      "summary": "The fastest visa in this dataset, but a temporary stay permit with no direct path to residency and no dependent sponsorship.",
+      "requirements": [
+        "Proof of remote income at or above the monthly minimum for the 6 months prior",
+        "Proof of remote work arrangement (contract or business registration)",
+        "Valid health insurance covering Estonia",
+        "Clean criminal record certificate"
+      ]
+    },
+    {
+      "id": "croatia",
+      "country": "Croatia",
+      "region": "Europe",
+      "schengen": true,
+      "visa": "Digital Nomad Residence Permit",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 2300, "currency": "EUR" },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0.4 },
+      "processingWeeks": { "min": 6, "max": 12 },
+      "pathToResidency": false,
+      "taxNote": "Income earned under this permit is generally exempt from Croatian income tax — confirm current treatment before relying on it.",
+      "summary": "Offers a tax exemption on the qualifying income, but time on this permit does not count toward residency.",
+      "requirements": [
+        "Proof of remote income at or above the monthly minimum",
+        "Proof of address in Croatia",
+        "Health insurance valid in Croatia",
+        "Clean criminal record certificate"
+      ]
+    },
+    {
+      "id": "greece",
+      "country": "Greece",
+      "region": "Europe",
+      "schengen": true,
+      "visa": "Digital Nomad Visa",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 3500, "currency": "EUR" },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0.2 },
+      "processingWeeks": { "min": 8, "max": 16 },
+      "pathToResidency": true,
+      "taxNote": "A 50% income tax reduction is available for the first 7 years for qualifying applicants who relocate tax residency — confirm eligibility.",
+      "summary": "Allows family sponsorship with relatively modest additional income requirements per dependent.",
+      "requirements": [
+        "Proof of remote income at or above the monthly minimum",
+        "Lease or property ownership in Greece",
+        "Health insurance valid in Greece",
+        "Clean criminal record certificate (apostilled)"
+      ]
+    },
+    {
+      "id": "mexico",
+      "country": "Mexico",
+      "region": "Americas",
+      "schengen": false,
+      "visa": "Temporary Resident Visa (remote income route)",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 2595, "currency": "USD" },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0.5 },
+      "processingWeeks": { "min": 3, "max": 6 },
+      "pathToResidency": true,
+      "taxNote": "Tax residency rules differ from visa status — staying past 183 days in a calendar year can trigger Mexican tax residency regardless of visa type.",
+      "summary": "Among the fastest applications here, with consulate appointments often available within weeks and renewal into permanent residency possible.",
+      "requirements": [
+        "Proof of remote income or sufficient savings, at consulate discretion",
+        "Valid passport with 1+ year validity",
+        "Consulate appointment in your country of legal residence"
+      ]
+    },
+    {
+      "id": "brazil",
+      "country": "Brazil",
+      "region": "Americas",
+      "schengen": false,
+      "visa": "Digital Nomad Visa (VITEM XIV)",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 1500, "currency": "USD" },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0 },
+      "processingWeeks": { "min": 4, "max": 10 },
+      "pathToResidency": false,
+      "taxNote": "Becoming a Brazilian tax resident is based on time in-country, not visa type — track your days if you want to avoid full Brazilian tax residency.",
+      "summary": "One of the lowest income thresholds here, and adds no extra income requirement for dependents.",
+      "requirements": [
+        "Proof of remote income or savings of at least 6x the monthly minimum",
+        "Clean criminal record certificate",
+        "Valid passport with 6+ months validity"
+      ]
+    },
+    {
+      "id": "uae",
+      "country": "United Arab Emirates",
+      "region": "Middle East",
+      "schengen": false,
+      "visa": "Virtual Working Programme (Remote Work Visa)",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 3500, "currency": "USD" },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0 },
+      "processingWeeks": { "min": 2, "max": 4 },
+      "pathToResidency": false,
+      "taxNote": "No federal personal income tax on foreign-earned income, and no capital gains or inheritance tax. This does not exempt citizens of countries with worldwide tax filing requirements (e.g. the US) from their home-country obligations.",
+      "summary": "The strongest tax position here and one of the fastest approvals, but renewable annually with no path to residency or citizenship.",
+      "requirements": [
+        "Proof of remote income at or above the monthly minimum for the 6 months prior (bank statement requirement increased from 3 to 6 months, effective Jan 2026)",
+        "Valid passport with 6+ months validity",
+        "Health insurance valid in the UAE",
+        "Proof of remote employment or business ownership outside the UAE"
+      ]
+    },
+    {
+      "id": "thailand",
+      "country": "Thailand",
+      "region": "Southeast Asia",
+      "schengen": false,
+      "visa": "Destination Thailand Visa (DTV)",
+      "incomeTest": { "type": "savings_threshold", "savingsThreshold": 14500, "currency": "USD", "note": "Tests savings (~500,000 THB), not monthly income. Each dependent must independently show the same threshold, or a joint account covering the combined total." },
+      "dependents": { "allowed": true, "savingsPerDependent": 14500 },
+      "processingWeeks": { "min": 1, "max": 4 },
+      "pathToResidency": false,
+      "taxNote": "Staying 180+ days in a calendar year makes you a Thai tax resident, and foreign income remitted into Thailand can become taxable under current rules — a genuinely complex area, confirm with a tax advisor before relying on a specific stay length.",
+      "summary": "Unusually fast and tests savings rather than income, but it's a special tourist visa rather than a residency-track permit, and you cannot work for Thai clients.",
+      "requirements": [
+        "Proof of at least $14,500 (500,000 THB) in personal savings, typically shown via 3 months of bank statements",
+        "Proof of remote work for a foreign employer or client (contract, portfolio, or business registration)",
+        "Valid passport with 6+ months validity",
+        "Application submitted from outside Thailand"
+      ]
+    },
+    {
+      "id": "malaysia",
+      "country": "Malaysia",
+      "region": "Southeast Asia",
+      "schengen": false,
+      "visa": "DE Rantau Nomad Pass",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 2000, "currency": "USD", "note": "Derived from the $24,000/year tech-professional threshold; other professions face a much higher $60,000/year threshold." },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0 },
+      "processingWeeks": { "min": 4, "max": 8 },
+      "pathToResidency": false,
+      "taxNote": "0% tax on foreign income is reported through the end of 2026 under current guidance — confirm whether this has been extended before relying on it for planning beyond that date.",
+      "summary": "Two income tracks — a lower threshold for tech/digital professionals and a much higher one for other professions — so which category you qualify under matters a lot.",
+      "requirements": [
+        "Proof of annual income of at least $24,000 (tech/digital roles) or $60,000 (other professions)",
+        "3 months of bank statements plus annual income proof",
+        "Valid passport with 14+ months validity and 6 empty pages",
+        "Clean criminal record certificate",
+        "Health insurance valid in Malaysia"
+      ]
+    },
+    {
+      "id": "italy",
+      "country": "Italy",
+      "region": "Europe",
+      "schengen": true,
+      "visa": "Digital Nomad Visa",
+      "incomeTest": { "type": "monthly_income", "monthlyMinimum": 2333, "currency": "EUR", "note": "€28,000/year headline threshold, expressed monthly." },
+      "dependents": { "allowed": true, "incomeUpliftPerDependent": 0.33 },
+      "processingWeeks": { "min": 4, "max": 17 },
+      "pathToResidency": true,
+      "taxNote": "New residents may qualify for Italy's 'regime impatriati' inbound-worker tax relief, which exempts a portion of qualifying income for a limited period — confirm current eligibility and percentages with a tax advisor.",
+      "summary": "Live since 2024, it lets highly skilled non-EU remote workers live in Italy for a renewable year, with a route to longer-term residency.",
+      "requirements": [
+        "Proof of remote income of at least €28,000/year (about €2,333/month)",
+        "University degree or recognised professional qualification (highly skilled)",
+        "At least 6 months' prior experience as a remote worker or freelancer",
+        "Health insurance valid in Italy with at least €30,000 coverage",
+        "Proof of accommodation in Italy",
+        "Clean criminal record certificate (apostilled) and a codice fiscale (tax code)"
+      ]
+    }
+  ]
+}

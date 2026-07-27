@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Open Nomad Visa Database",
+  "type": "object",
+  "required": ["meta", "countries"],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["version", "lastUpdated", "license"],
+      "properties": {
+        "name": { "type": "string" },
+        "version": { "type": "string" },
+        "lastUpdated": { "type": "string", "format": "date" },
+        "maintainer": { "type": "string" },
+        "homepage": { "type": "string", "format": "uri" },
+        "license": { "type": "string" }
+      }
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "country", "region", "visa", "incomeTest", "dependents", "processingWeeks", "pathToResidency"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_-]+$" },
+          "country": { "type": "string" },
+          "region": { "type": "string" },
+          "schengen": { "type": "boolean" },
+          "visa": { "type": "string" },
+          "incomeTest": {
+            "type": "object",
+            "required": ["type", "currency"],
+            "properties": {
+              "type": { "enum": ["monthly_income", "savings_threshold"] },
+              "monthlyMinimum": { "type": ["number", "null"] },
+              "savingsThreshold": { "type": ["number", "null"] },
+              "currency": { "type": "string" },
+              "note": { "type": "string" }
+            }
+          },
+          "dependents": {
+            "type": "object",
+            "required": ["allowed"],
+            "properties": {
+              "allowed": { "type": "boolean" },
+              "incomeUpliftPerDependent": { "type": ["number", "null"] },
+              "savingsPerDependent": { "type": ["number", "null"] }
+            }
+          },
+          "processingWeeks": {
+            "type": "object",
+            "required": ["min", "max"],
+            "properties": {
+              "min": { "type": "number" },
+              "max": { "type": "number" }
+            }
+          },
+          "pathToResidency": { "type": "boolean" },
+          "taxNote": { "type": "string" },
+          "summary": { "type": "string" },
+          "requirements": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}
